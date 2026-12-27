@@ -22,6 +22,6 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --legacy-peer-deps
-      - run: npm run lint
+      - run: npm run lint -- --ignore-pattern '.next/**'
       - run: npm run test --if-present
       - run: npm run build
